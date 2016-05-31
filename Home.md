@@ -17,5 +17,5 @@ ordinal
     plt.plot(x,y)
     plt.show()
 
-    /* adding value index by index
+
     new_list = [list_2.index(val) for val in list_1]
