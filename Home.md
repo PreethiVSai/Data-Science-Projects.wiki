@@ -8,7 +8,7 @@ Welcome to the Data-Science-Projects wiki!
 * logarithmic scale
 * discrete
 * continuous
-    Note : equal interval and discrete scales, where all of the values are numbers.
+Note : equal interval and discrete scales, where all of the values are numbers.
 ordinal
 
     import matplotlib.pyplot as plt
