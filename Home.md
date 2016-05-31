@@ -13,6 +13,7 @@ ordinal
 ***
 
     import matplotlib.pyplot as plt
+    from scipy.stats import kurtosis
 
 
     plt.plot(x,y)
