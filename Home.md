@@ -1,8 +1,8 @@
 
 
-**# Statistics : Things learnt**
+### **# Statistics : Things learnt**
 
-## ** Definitions : **
+** Definitions : 
 * equal interval
 * logarithmic scale
 * discrete
