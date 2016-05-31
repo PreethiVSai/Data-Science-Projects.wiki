@@ -2,8 +2,7 @@
 
 **# Statistics : Things learnt**
 
-_**## Definitions : **_
-
+## ** Definitions : **
 * equal interval
 * logarithmic scale
 * discrete
