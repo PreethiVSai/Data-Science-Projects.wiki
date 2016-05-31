@@ -14,11 +14,14 @@ ordinal
 
     import matplotlib.pyplot as plt
     from scipy.stats import kurtosis
+    import numpy
 
 
     plt.plot(x,y)
     plt.hist(student_scores)
     plt.show()
+    plt.axvline(variable, color="b") //blue line
 
 
     new_list = [list_2.index(val) for val in list_1]
+    a1 = numpy.median(val)
