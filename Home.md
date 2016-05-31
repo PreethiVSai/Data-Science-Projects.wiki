@@ -16,6 +16,7 @@ ordinal
 
 
     plt.plot(x,y)
+    plt.hist(student_scores)
     plt.show()
 
 
