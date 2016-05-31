@@ -1,8 +1,8 @@
-Welcome to the Data-Science-Projects wiki!
 
-# Statistics : Things learnt
 
-## Definitions : 
+**# Statistics : Things learnt**
+
+_**## Definitions : **_
 
 * equal interval
 * logarithmic scale
@@ -10,6 +10,8 @@ Welcome to the Data-Science-Projects wiki!
 * continuous
 Note : equal interval and discrete scales, where all of the values are numbers.
 ordinal
+
+***
 
     import matplotlib.pyplot as plt
 
