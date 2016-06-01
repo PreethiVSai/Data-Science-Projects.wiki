@@ -15,6 +15,7 @@ ordinal
     import matplotlib.pyplot as plt
     from scipy.stats import kurtosis
     import numpy
+    import pandas
 
 
     plt.plot(x,y)
@@ -25,3 +26,6 @@ ordinal
 
     new_list = [list_2.index(val) for val in list_1]
     a1 = numpy.median(val)
+    df.shape // how big is the df
+    df.dropna() // any row with missing values will be removed
+    df.dropna(subset=["a", "b"])//drop rows if any certain column values are missing
