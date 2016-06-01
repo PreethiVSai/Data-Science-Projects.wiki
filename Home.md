@@ -29,3 +29,7 @@ ordinal
     df.shape // how big is the df
     df.dropna() // any row with missing values will be removed
     df.dropna(subset=["a", "b"])//drop rows if any certain column values are missing
+
+
+***
+If we subtract the mean of a set of numbers from each of the numbers, the differences will always add up to zero.
