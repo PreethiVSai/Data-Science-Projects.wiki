@@ -9,7 +9,7 @@
 * continuous
 Note : equal interval and discrete scales, where all of the values are numbers.
 ordinal
-
+* Variance
 ***
 
     import matplotlib.pyplot as plt
@@ -32,4 +32,6 @@ ordinal
 
 
 ***
-If we subtract the mean of a set of numbers from each of the numbers, the differences will always add up to zero.
+* If we subtract the mean of a set of numbers from each of the numbers, the differences will always add up to zero.
+* Variance tells us how "spread out" the data is around the mean.We calculate variance by subtracting every value from the mean, squaring the results, and averaging them.
+    σ2=∑i=1n(xi−x¯)2n
